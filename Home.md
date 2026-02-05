@@ -6,7 +6,7 @@
 
 ### Ergebnisse der Gruppe
 
-[Anforderungsanalyse](https://github.com/sopra25D/gruppe03/Projekt2/-/wikis/Anforderungsanalyse)
+[Anforderungsanalyse](https://github.com/1000aramm/Sopra/wiki/Anforderungsanalyse)
 
 [Design](https://github.com/1000aramm/Sopra/wiki/Design)
 
