@@ -1,6 +1,6 @@
 ### Organisatorisches
 
-[Gruppeninformationen](https://github.com/sopra25D/gruppe03/Projekt2/-/wikis/Gruppeninformationen)
+[Gruppeninformationen](https://github.com/1000aramm/Sopra/wiki/Gruppeninformationen)
 
 [Leistungen](https://github.com/sopra25D/gruppe03/Projekt2/-/wikis/Leistungen)
 
